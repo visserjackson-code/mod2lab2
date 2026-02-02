@@ -1,0 +1,120 @@
+/* I. Selectors */
+/* Put styles for questions 1.1, 1.2, 1.3 and 1.4 here */
+article {
+    margin: 20px 0;
+padding: 20px;
+border: 1px solid black;
+}
+
+.style-me1 {
+    color: red;
+}
+
+#style-me2
+{
+    color: blue;
+}
+
+.style-me1 #style-me2 {
+    color: purple;
+}
+
+/* Put styles for questions 2.1 and 2.2 here */
+.my-descendants-are-styled p {
+    background-color: red;
+}
+.my-children-are-styled > p {
+    background-color: lightgreen;
+}
+/* II. Box model and common properties */
+/* Put styles for questions 1-8 here */
+.box {
+    background-color: lightsalmon;
+    background-image: url('/src/assets/images/img1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 10px 10px 5px 5px;
+    padding: 15px 15px 1750px 10px;
+    width: 100px;
+    height: .5vh;
+    border: 10px thick solid black;
+    box-sizing: border-box;
+    text-overflow: 5px;
+    overflow: hidden;
+    outline: 10px;
+    border-radius: 1em;
+}
+
+/* III. Positioning */
+/* Put styles for questions 1-3 here */
+
+.position-absolute {
+    position: absolute;
+    top: 0;
+    background-color: orange;
+}
+
+.position-relative {
+    position: relative;
+    background-color: lightblue;
+    left: 5;
+    right: 10;
+}
+
+.position-sticky {
+    position: sticky;
+    background-color: violet;
+    top: 3;
+}
+
+
+/* IV. Styling text */
+/* Put styles for questions 1-10 here */
+.text-style {
+    text-align: center;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    text-transform: capitalize;
+    text-decoration: wavy underline;
+
+}
+/* V. Styling links */
+/* Put styles for questions 1-3 here */
+a, a:link {
+    color: green;
+    font-size: 12px;
+    font-weight: normal;
+    text-decoration: underline;
+}
+
+a:hover, a:active, a:focus {
+    color: darkgreen;
+    text-decoration: wavy underline;
+}
+
+a:visited {
+    color: orange;
+    font-style: italic;
+}
+
+/* VI. calc() */
+/* Put styles for questions 1-3 here */
+
+.calc-style {
+    /* width: 100vw; */
+    width: calc(100vw - 100px);
+    background-color: cadetblue;
+}
+
+.fixed-width-column {
+    width: 350px;
+    display: inline-block;
+}
+    /* 
+    Use calc() to subtract the width of the fixed-width-col from the total page width and set a dynamically calculated width for the fluid-col so that the two elements appear side-by-side. */
+
+.fluid-col {
+    display: inline-block;
+    width: calc(100vw - 100px);
+}
